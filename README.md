@@ -13,6 +13,8 @@ User-friendly web app with Streamlit
 HuggingFace CodeGen model integration
 Display generated code with syntax highlighting
 
+<img width="1469" height="786" alt="Screenshot 2025-09-02 105144" src="https://github.com/user-attachments/assets/9b2e8df1-e3d3-4e63-bdfc-1f89f2733619" />
+
 **prompt-to-code/**
 │── app.py
 │── code_generator.py   👈 must be here
